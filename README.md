@@ -1,1 +1,1 @@
-# LS-Equity-Multi-Factor-Model
+# L/S Equity Multi Factor Model
