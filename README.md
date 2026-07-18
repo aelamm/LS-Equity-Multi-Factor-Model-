@@ -12,7 +12,7 @@ Rather than claiming to extract elusive, scalable **Alpha** ($\alpha$) from high
 
 ---
 
-## 🧠 1. Architecture & Methodology
+## 1. Architecture & Methodology
 
 ### A. Data Acquisition & Bias Mitigation
 Testing a strategy on the *current* S&P 500 constituents over the last decade introduces **Survivorship Bias** (ignoring delisted or bankrupt companies). To mitigate this at scale:
@@ -34,7 +34,7 @@ Financial markets are highly non-linear. A **Random Forest Regressor** is used t
 
 ---
 
-## 🛡️ 2. Risk Management
+## 2. Risk Management
 
 
 * **Sector Neutrality (Rank-Based Z-Score):** During sector bubbles (e.g., Tech in 2021), naïve models become 100% Long on a single sector. This engine ranks and normalizes predictions *strictly within their GICS sectors*. The portfolio buys the best Tech stock *and* the best Energy stock, neutralizing sector-specific crash risks.
@@ -42,7 +42,7 @@ Financial markets are highly non-linear. A **Random Forest Regressor** is used t
 
 ---
 
-## ⚙️ 3. Microstructure & Macro Regime Overlay
+## 3. Microstructure & Macro Regime Overlay
 
 
 * **VWAP Execution Smoothing:** Institutional-size orders move the market (Slippage). Target weights are smoothed over a 10-day rolling window to simulate Volume Weighted Average Price (VWAP) execution, crushing daily **Turnover** to ~6%.
@@ -52,7 +52,7 @@ Financial markets are highly non-linear. A **Random Forest Regressor** is used t
 
 ---
 
-## 📈 4. Out-Of-Sample Performance (2021-2024)
+## 4. Out-Of-Sample Performance (2021-2024)
 
 The backtest incorporates **1.5 bps transaction costs** . 
 
