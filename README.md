@@ -8,7 +8,7 @@
 
 This repository contains a Long/Short Equity quantitative trading engine leveraging non-linear Machine Learning (Random Forest), rigorous risk constraints (Sector Neutrality, Risk Parity), and macroeconomic regime-switching.
 
-Rather than claiming to extract elusive, scalable **Alpha** ($\alpha$) from highly efficient mega-cap markets, the primary goal of this project is to **empirically demonstrate the limitations of classical and ML-based factor models** when restricted to basic, publicly available data.
+The primary goal of this project is to **explore the limitations of classical and ML-based factor models** when restricted to basic, publicly available data.
 
 ---
 
@@ -58,7 +58,7 @@ The backtest incorporates **1.5 bps transaction costs** .
 
 | Metric | Result | Industry Context |
 | :--- | :--- | :--- |
-| **Annualized Return** | `+4.79%` | Pure Alpha (Net of SPY performance) |
+| **Annualized Return** | `+4.79%` | Net of SPY performance |
 | **Annual Volatility** | `8.37%` | Controlled risk profile |
 | **Sharpe Ratio (Net)** | `0.57` | Highly robust for L/S Mega-Caps post-frictions |
 | **Max Drawdown** | `-8.40%` | Capital preservation achieved |
